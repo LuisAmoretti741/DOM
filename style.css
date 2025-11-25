@@ -16,3 +16,17 @@
 .fruit-div {
     border: 2px solid black;
 }
+
+.cosmetico-card {
+    border: 1px solid #2e1a1a;
+    padding: 15px;
+    border-radius: 10px;
+    background: #4249ca;
+}
+
+.cosmetico-card2 {
+    border: 1px solid #e31b1b;
+    padding: 15px;
+    border-radius: 10px;
+    background: #38d343;
+}
