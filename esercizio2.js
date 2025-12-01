@@ -11,7 +11,7 @@ const nintendoGames = [
         rating: 97,
         priceUSD: 49.99,
         isExclusive: true,
-        img: "https://i.ytimg.com/vi/t2tSpCSrPjQ/maxresdefault.jpg"
+        img: "https://m.media-amazon.com/images/I/81KGsbq8ekL._AC_UF894,1000_QL80_.jpg"
     },
     {
         title: "Super Mario Odyssey",
@@ -23,7 +23,7 @@ const nintendoGames = [
         rating: 97,
         priceUSD: 69.99,
         isExclusive: true,
-        img: "https://static.wikia.nocookie.net/fantendo/images/5/51/Super_Mario_Odyssey_2_box_art.png/revision/latest/scale-to-width-down/1200?cb=20251025163835"
+        img: "https://m.media-amazon.com/images/I/91-VfRp-i0L.jpg"
     },
     {
         title: "Animal Crossing: New Horizons",
@@ -35,7 +35,7 @@ const nintendoGames = [
         rating: 90,
         priceUSD: 39.99,
         isExclusive: true,
-        img: "https://assets.nintendo.eu/image/upload/f_auto,c_limit,w_992,q_auto:low/MNS/NOE/70010000027620/1.1_2000x2000_ProductTile_Switch_AnimalCrossingNewHorizons_KeyVisual_enGB_v1_100q"
+        img: "https://m.media-amazon.com/images/I/81s8etnYPrL.jpg"
     },
     {
         title: "Metroid Dread",
@@ -46,7 +46,8 @@ const nintendoGames = [
         isMultiplayer: false,
         rating: 88,
         priceUSD: 59.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://m.media-amazon.com/images/I/8176HX52haL._AC_UF894,1000_QL80_.jpg"
     },
     {
         title: "Splatoon 3",
@@ -57,7 +58,8 @@ const nintendoGames = [
         isMultiplayer: true,
         rating: 83,
         priceUSD: 19.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://m.media-amazon.com/images/I/81dRB41yHrL._AC_UF894,1000_QL80_.jpg"
     },
     {
         title: "Pokémon Scarlet and Violet",
@@ -68,7 +70,8 @@ const nintendoGames = [
         isMultiplayer: true,
         rating: 72,
         priceUSD: 29.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://www.nintendo.com/ph/switch/scarlet_violet/img/hero_sp.jpg"
     },
     {
         title: "Super Smash Bros. Ultimate",
@@ -79,7 +82,8 @@ const nintendoGames = [
         isMultiplayer: true,
         rating: 93,
         priceUSD: 89.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://m.media-amazon.com/images/I/81Su3JGKtvL.jpg"
     },
     {
         title: "Mario Kart 8 Deluxe",
@@ -90,7 +94,8 @@ const nintendoGames = [
         isMultiplayer: true,
         rating: 92,
         priceUSD: 69.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://m.media-amazon.com/images/I/71jZAGKRAQL._AC_UF894,1000_QL80_.jpg"
     },
     {
         title: "Fire Emblem: Three Houses",
@@ -101,7 +106,8 @@ const nintendoGames = [
         isMultiplayer: false,
         rating: 89,
         priceUSD: 58.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://m.media-amazon.com/images/I/81VouJQ657L.jpg"
     },
     {
         title: "Luigi’s Mansion 3",
@@ -112,7 +118,8 @@ const nintendoGames = [
         isMultiplayer: true,
         rating: 86,
         priceUSD: 19.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://m.media-amazon.com/images/I/81cHm50auZL._AC_UF1000,1000_QL80_.jpg"
     },
     {
         title: "Donkey Kong Country: Tropical Freeze",
@@ -123,7 +130,8 @@ const nintendoGames = [
         isMultiplayer: true,
         rating: 87,
         priceUSD: 36.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://m.media-amazon.com/images/I/91GQSDUyPxL.jpg"
     },
     {
         title: "Xenoblade Chronicles 3",
@@ -134,7 +142,8 @@ const nintendoGames = [
         isMultiplayer: false,
         rating: 89,
         priceUSD: 19.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://m.media-amazon.com/images/I/81gj7E+V8GL.jpg"
     },
     {
         title: "Kirby and the Forgotten Land",
@@ -145,7 +154,8 @@ const nintendoGames = [
         isMultiplayer: true,
         rating: 85,
         priceUSD: 89.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://m.media-amazon.com/images/I/81z+7XjYWeL._AC_UF894,1000_QL80_.jpg"
     },
     {
         title: "Bayonetta 3",
@@ -156,7 +166,8 @@ const nintendoGames = [
         isMultiplayer: false,
         rating: 87,
         priceUSD: 36.99,
-        isExclusive: true
+        isExclusive: true,
+        img: "https://m.media-amazon.com/images/I/81YcjO4b6XL._AC_UF1000,1000_QL80_.jpg"
     }
 ]
 
@@ -172,12 +183,12 @@ function renderGameList(games) {
         gameCard.classList.add('games-div');
         gameCont.appendChild(gameCard);
 
-        const titleP = document.createElement('p');
-        titleP.appendChild(document.createTextNode('nome: ' + game.title));
+        const titleP = document.createElement('h3');
+        titleP.appendChild(document.createTextNode(game.title));
         gameCard.appendChild(titleP);
 
         const platformP = document.createElement('p');
-        platformP.appendChild(document.createTextNode('piattaforma: $' + game.platform));
+        platformP.appendChild(document.createTextNode('piattaforma: ' + game.platform));
         gameCard.appendChild(platformP);
 
         const genereP = document.createElement('p');

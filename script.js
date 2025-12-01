@@ -209,3 +209,13 @@ const badDiv = document.getElementById('bad-div');
 badDiv.addEventListener('mouseenter', () => badDiv.innerHTML = 'che fai? mi tocchi??');
 badDiv.addEventListener('mouseleave', () => badDiv.innerHTML = 'fai attenzione!!!')
 
+// Style
+
+const styleDiv = document.getElementById('style-div');
+
+styleDiv.style.background = 'purple';
+styleDiv.style.color = 'gold';
+
+const imgCrow = document.getElementById('crow-img');
+
+imgCrow.setAttribute('width', '300')
